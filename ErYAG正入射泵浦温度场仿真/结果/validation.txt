@@ -1,0 +1,6 @@
+% Model:              Untitled.mph
+% Version:            COMSOL 6.3.0.290
+% Date:               Nov 29 2026, 22:00
+% Table:              表格 2 - 
+% T0                     coarse_Tmax              steady_Tmax              steady_Tmin              steady_Tmean             heat_integral            heat_analytic            boundary_heat_loss       steady_balance_relative  mesh_peak_rise_change    zero_power_max_error     time_end                 transient_final_Tmax     transient_steady_rise_difference xPump_mm                 yPump_mm                 theta_air_deg            beta_crystal_deg
+293.15                   302.8603702387295        302.8623336647562        293.27183146805066       293.69797638585476       0.04974514978118363      0.049745149525463446     0.049747746828608976     5.220704803317773E-5     2.0215800798754934E-4    5.6843418860808015E-14   60                       302.8624742041381        1.4470197045712221E-5            5                        4                        25                       13.427091218296978

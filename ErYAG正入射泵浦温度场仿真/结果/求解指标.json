@@ -1,0 +1,27 @@
+{
+  "T0": 293.15,
+  "coarse_Tmax": 302.8603702387295,
+  "steady_Tmax": 302.8623336647562,
+  "steady_Tmin": 293.27183146805066,
+  "steady_Tmean": 293.69797638585476,
+  "heat_integral": 0.04974514978118363,
+  "heat_analytic": 0.049745149525463446,
+  "boundary_heat_loss": 0.049747746828608976,
+  "steady_balance_relative": 5.220704803317773e-05,
+  "mesh_peak_rise_change": 0.00020215800798754934,
+  "zero_power_max_error": 5.684341886080802e-14,
+  "time_end": 60.0,
+  "transient_final_Tmax": 302.8624742041381,
+  "transient_steady_rise_difference": 1.4470197045712221e-05,
+  "xPump_mm": 5.0,
+  "yPump_mm": 4.0,
+  "theta_air_deg": 25.0,
+  "beta_crystal_deg": 13.427091218296978,
+  "steady_Tmax_refined_K": 302.86470392098965,
+  "hotspot_raw": [
+    0.00499349181909056,
+    0.004000000000000001,
+    0.0,
+    302.86470392098965
+  ]
+}

@@ -1,0 +1,2 @@
+﻿T0,coarse_Tmax,steady_Tmax,steady_Tmin,steady_Tmean,heat_integral,heat_analytic,boundary_heat_loss,steady_balance_relative,mesh_peak_rise_change,zero_power_max_error,time_end,transient_final_Tmax,transient_steady_rise_difference,xPump_mm,yPump_mm,theta_air_deg,beta_crystal_deg
+293.15,302.8603702387,302.8623336648,293.2718314681,293.6979763859,0.04974514978118,0.04974514952546,0.04974774682861,5.220704805577e-05,0.0002021580080051,5.684341886081e-14,60,302.8624742041,1.447019732079e-05,5,4,25,13.4270912183

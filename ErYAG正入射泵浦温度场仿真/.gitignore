@@ -1,0 +1,7 @@
+**/runtime_prefs/*
+!/runtime_prefs/comsol.prefs
+*.class
+*.class.status
+*.class.recovery
+*.mph.lock
+__pycache__/

@@ -1,0 +1,6 @@
+% Model:              ErYAG_3pct_normal_incidence.mph
+% Version:            COMSOL 6.3.0.290
+% Date:               Nov 29 2026, 21:53
+% Table:              表格 4 - 
+% Tmax_K                 volume_m3                contact_m2               air_m2                   heat_W
+318.2412379927694        9.99999999999996E-8      3.999999999999988E-5     1.9999999999999554E-4    0.3320852603616945

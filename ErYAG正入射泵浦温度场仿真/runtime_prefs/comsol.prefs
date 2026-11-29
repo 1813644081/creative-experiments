@@ -1,0 +1,8 @@
+security.external.enable=on
+security.external.filepermission=limited
+security.external.propertypermission=on
+security.external.netpermission=off
+security.external.runtimepermission=off
+security.comsol.allowbatch=on
+security.comsol.allowmethods=on
+security.comsol.allowexternalprocess=off
