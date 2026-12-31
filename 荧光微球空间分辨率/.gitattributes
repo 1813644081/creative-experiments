@@ -1,0 +1,7 @@
+.gitattributes text eol=lf
+*.zip binary
+*.png binary
+*.csv -text whitespace=cr-at-eol
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
